@@ -1,3 +1,5 @@
+
+
 # ✈️ TG Session Generator
 
 一个基于 Web 的 Telegram Session String 生成工具，支持二维码扫码和手机号登录。Docker 部署，开箱即用。
@@ -19,5 +21,7 @@ docker run -d \
   --name tg-session \
   -p 8899:8899 \
   -v $(pwd)/sessions:/app/sessions \
+  -e TG_LANG=zh \
   --restart unless-stopped \
   xudahua520/tg-session:latest
+```
